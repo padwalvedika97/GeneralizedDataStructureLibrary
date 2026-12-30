@@ -44,7 +44,7 @@ SinglyLLL<T> :: SinglyLLL()
 //    Function Name : Display
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Display they Linked List
+//    Description :   Used to Display the Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -70,7 +70,7 @@ void SinglyLLL<T> :: Display()
 //    Function Name : Count
 //    Input :         Data of node
 //    Output :        count of nodes
-//    Description :   Used to Count they node in Linked List
+//    Description :   Used to Count the node in Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -117,7 +117,7 @@ void SinglyLLL<T> :: InsertFirst(T no)
 //    Function Name : InsertLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Insert they new node at last position
+//    Description :   Used to Insert the new node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -159,7 +159,7 @@ void SinglyLLL<T> :: InsertLast(T no)
 //    Function Name : InsertAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to insert they new node at any position
+//    Description :   Used to insert the new node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -211,7 +211,7 @@ void SinglyLLL<T> :: InsertAtPos(T no,int pos)
 //    Function Name : DeleteFirst
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at first position
+//    Description :   Used to delete the node at first position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -247,7 +247,7 @@ void SinglyLLL<T> :: DeleteFirst()
 //    Function Name : DeleteLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at last position
+//    Description :   Used to delete the node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -287,7 +287,7 @@ void SinglyLLL<T> :: DeleteLast()
 //    Function Name : DeleteAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at any position
+//    Description :   Used to delete the node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -349,7 +349,7 @@ SinglyCLL<T> :: SinglyCLL()
 //    Function Name : Display
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Display they Linked List
+//    Description :   Used to Display the Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -382,7 +382,7 @@ void SinglyCLL<T> :: Display()
 //    Function Name : Count
 //    Input :         Data of node
 //    Output :        count of nodes
-//    Description :   Used to Count they node in Linked List
+//    Description :   Used to Count the node in Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -431,7 +431,7 @@ void SinglyCLL<T> :: InsertFirst(T no)
 //    Function Name : InsertLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Insert they new node at last position
+//    Description :   Used to Insert the new node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -466,7 +466,7 @@ void SinglyCLL<T> :: InsertLast(T no)
 //    Function Name : InsertAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to insert they new node at any position
+//    Description :   Used to insert the new node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -518,7 +518,7 @@ void SinglyCLL<T> :: InsertAtPos(T no , int pos)
 //    Function Name : DeleteFirst
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at first position
+//    Description :   Used to delete the node at first position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -558,7 +558,7 @@ void SinglyCLL<T> :: DeleteFirst()
 //    Function Name : DeleteLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at last position
+//    Description :   Used to delete the node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -602,7 +602,7 @@ void SinglyCLL<T> :: DeleteLast()
 //    Function Name : DeleteAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at any position
+//    Description :   Used to delete the node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -667,7 +667,7 @@ DoublyLLL<T> :: DoublyLLL()
 //    Function Name : Display
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Display they Linked List
+//    Description :   Used to Display the Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -692,7 +692,7 @@ void DoublyLLL<T> :: Display()
 //    Function Name : Count
 //    Input :         Data of node
 //    Output :        count of nodes
-//    Description :   Used to Count they node in Linked List
+//    Description :   Used to Count the node in Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -741,7 +741,7 @@ void DoublyLLL<T> :: InsertFirst(T no)
 //    Function Name : InsertLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Insert they new node at last position
+//    Description :   Used to Insert the new node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -785,7 +785,7 @@ void DoublyLLL<T> :: InsertLast(T no)
 //    Function Name : InsertAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to insert they new node at any position
+//    Description :   Used to insert the new node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -843,7 +843,7 @@ void DoublyLLL<T> :: InsertAtPos(T no, int Pos)
 //    Function Name : DeleteFirst
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at first position
+//    Description :   Used to delete the node at first position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -880,7 +880,7 @@ void DoublyLLL<T> :: DeleteFirst()
 //    Function Name : DeleteLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at last position
+//    Description :   Used to delete the node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -921,7 +921,7 @@ void DoublyLLL<T> :: DeleteLast()
 //    Function Name : DeleteAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at any position
+//    Description :   Used to delete the node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -987,7 +987,7 @@ DoublyCLL<T> :: DoublyCLL()
 //    Function Name : Display
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Display they Linked List
+//    Description :   Used to Display the Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -1020,7 +1020,7 @@ void DoublyCLL<T> :: Display()
 //    Function Name : Count
 //    Input :         Data of node
 //    Output :        count of nodes
-//    Description :   Used to Count they node in Linked List
+//    Description :   Used to Count the node in Linked List
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -1073,7 +1073,7 @@ void DoublyCLL<T> :: InsertFirst(T no)
 //    Function Name : InsertLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to Insert they new node at last position
+//    Description :   Used to Insert the new node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -1112,7 +1112,7 @@ void DoublyCLL<T> :: InsertLast(T no)
 //    Function Name : InsertAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to insert they new node at any position
+//    Description :   Used to insert the new node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -1167,7 +1167,7 @@ void DoublyCLL<T> :: InsertAtPos(T no , int Pos)
 //    Function Name : DeleteFirst
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at first position
+//    Description :   Used to delete the node at first position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -1209,7 +1209,7 @@ void DoublyCLL<T> :: DeleteFirst()
 //    Function Name : DeleteLast
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at last position
+//    Description :   Used to delete the node at last position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
@@ -1250,7 +1250,7 @@ void DoublyCLL<T> :: DeleteLast()
 //    Function Name : DeleteAtPos
 //    Input :         Data of node
 //    Output :        Nothing
-//    Description :   Used to delete they node at any position
+//    Description :   Used to delete the node at any position
 //    Author :        Vedika Sudhakar Padwal
 //    Date :          30/12/2026
 // 
